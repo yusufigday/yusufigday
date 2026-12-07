@@ -2,7 +2,7 @@
 
 ### 👨‍💻 About Me
 
-* 💻 3rd Year Computer Engineering Student at MAKÜ.
+* 💻 4rd Year Computer Engineering Student at MAKÜ.
 * 🎯 Passionate **Java Backend Developer** focused on building secure, scalable, and high-performance RESTful APIs.
 * 🌱 Currently deep diving into **Microservices architecture, Event-Driven Systems, and Observability**.
 * ⚡ Always eager to learn and implement industry best practices (Clean Architecture, SOLID, CI/CD).
